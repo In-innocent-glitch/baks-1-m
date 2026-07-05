@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>❤️ Happy One Month Jane ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fad0c4,#ffd1ff);
+background-size:400% 400%;
+animation:bg 15s ease infinite;
+overflow-x:hidden;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:30px;
+
+}
+
+@keyframes bg{
+
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+
+}
+
+.container{
+
+width:100%;
+max-width:760px;
+
+background:rgba(255,255,255,.88);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.35);
+
+border-radius:28px;
+
+padding:40px;
+
+box-shadow:0 20px 50px rgba(0,0,0,.2);
+
+position:relative;
+
+.container{
+
+position:relative;
+z-index:1000;
+
+}
+
+}
+
+h1{
+
+text-align:center;
+font-size:42px;
+color:#d81b60;
+margin-bottom:10px;
+font-weight:700;
+text-shadow:none;
+
+}
+.subtitle{
+
+text-align:center;
+color:#444;
+font-size:18px;
+margin-bottom:35px;
+font-weight:500;
+
+}
+.card{
+
+display:none;
+
+animation:fade .7s;
+
+}
+
+.card.active{
+
+display:block;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+h2{
+
+color:#c2185b;
+margin-bottom:20px;
+font-size:30px;
+
+}
+.question{
+
+font-size:22px;
+line-height:1.8;
+color:#333;
+margin-bottom:25px;
+font-weight:500;
+
+}
+input{
+
+width:100%;
+
+padding:16px;
+
+border:none;
+
+outline:none;
+
+font-size:18px;
+
+border-radius:14px;
+
+margin-bottom:20px;
+
+position:relative;
+z-index:9999;
+
+}
+select{
+
+width:100%;
+
+padding:16px;
+
+border:none;
+
+outline:none;
+
+font-size:18px;
+
+border-radius:14px;
+
+margin-bottom:20px;
+
+background:white;
+
+}
+
+button{
+
+width:100%;
+
+padding:16px;
+
+border:none;
+
+border-radius:14px;
+
+font-size:18px;
+
+background:#ff4d88;
+
+color:white;
+
+cursor:pointer;
+
+transition:.3s;
+
+font-weight:600;
+
+position:relative;
+z-index:9999;
+touch-action:manipulation;
+
+}
+button:hover{
+
+transform:scale(1.03);
+
+background:#ff246f;
+
+}
+
+.message{
+
+margin-top:15px;
+font-size:18px;
+font-weight:600;
+color:#c2185b;
+
+}
+.final{
+
+text-align:center;
+
+}
+
+.final h2{
+
+font-size:45px;
+
+margin-bottom:20px;
+
+}
+
+.note{
+
+margin-top:25px;
+
+background:white;
+
+color:#444;
+
+padding:25px;
+
+border-radius:20px;
+
+text-align:left;
+
+font-size:19px;
+
+line-height:1.9;
+
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+display:none;
+
+}
+
+.heart-main{
+
+font-size:90px;
+
+animation:beat 1s infinite;
+
+margin-bottom:20px;
+
+}
+
+@keyframes beat{
+
+0%,100%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.15);
+
+}
+
+}
+
+/* Floating Hearts */
+
+.floating-heart{
+
+position:fixed;
+
+bottom:-60px;
+
+pointer-events:none;
+
+animation:float linear forwards;
+
+z-index:1;
+
+opacity:.85;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0) rotate(0deg);
+
+opacity:0;
+
+}
+
+10%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/* Confetti */
+
+.confetti{
+
+position:fixed;
+
+top:-10px;
+
+width:10px;
+
+height:18px;
+
+z-index:999;
+
+animation:confettiFall linear forwards;
+
+}
+
+@keyframes confettiFall{
+
+0%{
+
+transform:translateY(-20px) rotate(0deg);
+
+}
+
+100%{
+
+transform:translateY(120vh) rotate(720deg);
+
+}
+
+}
+.choice-box{
+
+    position:relative;
+
+    height:140px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:30px;
+
+}
+
+.choice-box button{
+
+    width:150px;
+
+    height:60px;
+
+    font-size:20px;
+
+}
+
+#rahulBtn{
+
+    position:relative;
+    z-index:2;
+
+}
+
+#janeBtn{
+
+    position:absolute;
+    right:40px;
+    z-index:1;
+
+}
+
+.typewriter{
+
+border-right:3px solid #ff4d88;
+
+white-space:pre-wrap;
+
+overflow:hidden;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card active" id="welcome">
+
+<h1>❤️ Happy One Month ❤️</h1>
+
+<p class="subtitle">
+
+Hi Jane ❤️
+
+I made something special just for you.
+
+Before you read my surprise,
+let's see how well you remember our little journey together.
+
+Are you ready? 😊
+
+</p>
+
+<button onclick="startGame()">
+Start the Game ❤️
+</button>
+
+</div>
+
+<div class="card" id="card1">
+<h2>Question 1</h2>
+
+<p class="question">
+What was the day we talked for the very first time?
+</p>
+
+<input id="a1" placeholder="Type your answer...">
+
+<button onclick="check(1,['saturday'])">
+Submit ❤️
+</button>
+
+<p id="m1" class="message"></p>
+
+</div>
+
+<div class="card" id="card2">
+
+<h2>Question 2</h2>
+
+<p class="question">
+Who has more patience between us? 🤭
+</p>
+
+<div class="choice-box">
+
+<button id="rahulBtn" onclick="correctAnswer()">
+Rahul 😌
+</button>
+
+<button id="janeBtn">
+Jane 😎
+</button>
+
+</div>
+
+<p id="m2" class="message"></p>
+
+</div>
+<div class="card" id="card3">
+
+<h2>Question 3</h2>
+
+<p class="question">
+
+Who said "I love you" first? ❤️
+
+</p>
+
+<input id="a3" placeholder="Type your answer...">
+
+<button onclick="check(3,['jane'],'It starts with J ❤️')">
+
+Next ❤️
+
+</button>
+<p id="m3" class="message"></p>
+
+</div>
+
+<div class="card" id="card4">
+
+<h2>Question 4</h2>
+
+<p class="question">
+Who is more angrier? 😤
+</p>
+
+<div class="choice-box">
+
+<button id="janeAngry" onclick="correctAngry()">
+Jane 😡
+</button>
+
+<button id="rahulAngry">
+Rahul 😇
+</button>
+
+</div>
+
+<p id="m4" class="message"></p>
+
+</div>
+<p id="m4" class="message"></p>
+
+</div>
+<div class="card" id="card5">
+
+<h2>Question 5</h2>
+
+<p class="question">
+
+Who is more irritating? 😂
+
+</p>
+
+<div class="choice-box">
+
+<button onclick="correctIrritating()">
+
+Rahul 😅
+
+</button>
+
+<button onclick="wrongIrritating()">
+
+Jane 😇
+
+</button>
+
+</div>
+
+<p id="m5" class="message"></p>
+
+</div>
+<div class="card final" id="final">
+
+<div class="heart-main">
+
+❤️
+
+</div>
+
+<h2>
+
+You Solved Every Riddle
+
+</h2>
+
+<p style="color:white;font-size:20px;margin-bottom:25px;">
+
+Now it's my turn...
+
+I have something to tell you.
+
+</p>
+
+<div class="note typewriter" id="note"></div>
+
+</div>
+
+<script>
+
+// --------------------
+// RIDDLE ANSWERS
+// --------------------
+function startGame(){
+
+    document.getElementById("welcome").classList.remove("active");
+
+    document.getElementById("card1").classList.add("active");
+
+}
+
+function normalize(text){
+    return text.trim().toLowerCase();
+}
+
+function check(level,answers){
+
+    const input=document.getElementById("a"+level);
+    const msg=document.getElementById("m"+level);
+
+    if(answers.includes(normalize(input.value))){
+
+        msg.innerHTML="❤️ Correct!";
+
+        setTimeout(()=>{
+
+            document.getElementById("card"+level).classList.remove("active");
+            document.getElementById("card"+(level+1)).classList.add("active");
+
+        },700);
+
+    }
+
+    else{
+
+        msg.innerHTML="🥺 Almost... Try again.";
+
+    }
+
+}
+
+
+
+// --------------------
+// FINAL BUTTON
+// --------------------
+
+function finishGame(){
+
+    let answer=document.getElementById("a5").value.trim();
+
+    if(answer.length<2){
+
+        document.getElementById("m5").innerHTML="❤️ Type your beautiful name.";
+
+        return;
+
+    }
+
+    document.getElementById("card5").classList.remove("active");
+
+    document.getElementById("final").classList.add("active");
+
+    startConfetti();
+
+    startTyping();
+
+}
+
+
+
+// --------------------
+// FLOATING HEARTS
+// --------------------
+
+const hearts=["❤️","💖","💕","💗","💘","💞"];
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.className="floating-heart";
+
+    heart.innerHTML=hearts[Math.floor(Math.random()*hearts.length)];
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.fontSize=(18+Math.random()*30)+"px";
+
+    heart.style.animationDuration=(5+Math.random()*5)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+
+        heart.remove();
+
+    },10000);
+
+}
+
+setInterval(createHeart,1000);
+
+
+
+// --------------------
+// CONFETTI
+// --------------------
+
+const confettiColors=[
+
+"#ff4d6d",
+
+"#ff99c8",
+
+"#ffc8dd",
+
+"#bde0fe",
+
+"#cdb4db",
+
+"#ffffff"
+
+];
+
+function startConfetti(){
+
+    for(let i=0;i<180;i++){
+
+        let piece=document.createElement("div");
+
+        piece.className="confetti";
+
+        piece.style.left=Math.random()*100+"vw";
+
+        piece.style.background=
+
+        confettiColors[Math.floor(Math.random()*confettiColors.length)];
+
+        piece.style.animationDuration=(3+Math.random()*3)+"s";
+
+        piece.style.opacity=Math.random();
+
+        document.body.appendChild(piece);
+
+        setTimeout(()=>{
+
+            piece.remove();
+
+        },6500);
+
+    }
+
+}
+
+
+
+// --------------------
+// TYPEWRITER
+// --------------------
+
+let noteText=`💌 Dear Jane,
+
+"It's been one month.
+
+Just one month... yet it feels like I've known you for much longer.
+
+In this one month, we've handled our relationship surprisingly well. We've laughed together, stayed up talking, missed each other, reassured each other, and grown closer despite the distance.
+
+I've seen so many sides of you.
+
+Your happiness.
+Your sadness.
+Your excitement.
+Your overthinking.
+Your little tantrums.
+Your caring side.
+
+And every single emotion you've shown me has made me fall for you even more.
+
+The more I've known you,
+the more I've been attracted to you.
+
+Not just because you're beautiful...
+
+But because of your character.
+
+Your smile.
+
+Your kindness.
+
+Your humour (even if it's just a little 😝).
+
+Your cute tantrums.
+
+Your heart.
+
+Everything that makes you... YOU.
+
+And I'll keep falling for you over and over again until my very last breath.
+
+You're not just another person in my life.
+
+You're my oxygen in the air.
+
+The hydrogen in water.
+
+The peace in my mind.
+
+The calm in my chaos.
+
+The reason behind so many of my smiles.
+
+The love for which I'm beautifully blind.
+
+You're important to my survival in ways words can never fully explain.
+
+Thank you...
+
+Thank you for trusting me.
+
+Thank you for choosing me.
+
+Thank you for making ordinary days feel extraordinary.
+
+Distance may separate us physically,
+but it has never separated our hearts.
+
+Happy One Month, my love. ❤️
+
+I hope one day we'll look back at this little game together, smiling because we'll finally be sitting beside each other instead of staring at our screens.
+
+Until then...
+
+I'll keep loving you.
+
+Every day.
+
+A little more than yesterday.
+
+And a little less than tomorrow.
+
+Happy One Month, Jane.
+
+I love you endlessly.
+
+Forever yours,
+
+❤️";
+
+
+`;
+
+let index=0;
+
+function startTyping(){
+
+    document.getElementById("note").style.display="block";
+
+    typeLetter();
+
+}
+
+function typeLetter(){
+
+    if(index<noteText.length){
+
+        document.getElementById("note").innerHTML+=noteText.charAt(index);
+
+        index++;
+
+        setTimeout(typeLetter,28);
+
+    }
+
+}
+let janeTries = 0;
+
+const janeBtn = document.getElementById("janeBtn");
+const rahulBtn = document.getElementById("rahulBtn");
+
+function moveJane(){
+
+    janeTries++;
+
+    if(janeTries < 5){
+
+        janeBtn.style.position = "absolute";
+        janeBtn.style.left = Math.random()*220 + "px";
+        janeBtn.style.top = Math.random()*60 + "px";
+
+    }else{
+
+        // Hide Jane behind Rahul
+        janeBtn.style.left = rahulBtn.offsetLeft + "px";
+        janeBtn.style.top = rahulBtn.offsetTop + "px";
+        janeBtn.style.zIndex = "1";
+        rahulBtn.style.zIndex = "2";
+
+    }
+
+}
+
+janeBtn.addEventListener("mouseenter", moveJane);
+
+janeBtn.addEventListener("click", function(e){
+
+    e.preventDefault();
+    moveJane();
+
+});
+
+function correctAnswer(){
+
+    document.getElementById("m2").innerHTML = "😂 Correct! I knew you'd admit it ❤️";
+
+    setTimeout(function(){
+
+        document.getElementById("card2").classList.remove("active");
+        document.getElementById("card3").classList.add("active");
+
+    },800);
+
+}
+function checkSelect(){
+
+    const ans = document.getElementById("a4").value;
+
+    if(ans === "character"){
+
+        document.getElementById("m4").innerHTML = "❤️ Exactly!";
+
+        setTimeout(function(){
+
+            document.getElementById("card4").classList.remove("active");
+            document.getElementById("card5").classList.add("active");
+
+        },700);
+
+    }else{
+
+        document.getElementById("m4").innerHTML =
+        "🥺 I love all of them... but one stands above the rest. Try again ❤️";
+
+    }
+
+}
+// ===========================
+// QUESTION 4 - WHO IS MORE ANGRIER?
+// ===========================
+
+let angryTries = 0;
+
+const rahulAngry = document.getElementById("rahulAngry");
+const janeAngry = document.getElementById("janeAngry");
+
+function moveRahul(){
+
+    angryTries++;
+
+    if(angryTries < 5){
+
+        rahulAngry.style.position = "absolute";
+        rahulAngry.style.left = Math.random()*220 + "px";
+        rahulAngry.style.top = Math.random()*60 + "px";
+
+    }else{
+
+        // Hide behind Jane after 5 tries
+        rahulAngry.style.left = janeAngry.offsetLeft + "px";
+        rahulAngry.style.top = janeAngry.offsetTop + "px";
+        rahulAngry.style.zIndex = "1";
+        janeAngry.style.zIndex = "2";
+
+        document.getElementById("m4").innerHTML =
+        "💡 Hint: I think it's Jane 😆";
+
+    }
+
+}
+
+rahulAngry.addEventListener("mouseenter", moveRahul);
+
+rahulAngry.addEventListener("click", function(e){
+
+    e.preventDefault();
+    moveRahul();
+
+});
+
+function correctAngry(){
+
+    document.getElementById("m4").innerHTML =
+    "❤️ Correct! Jane wins this one 😆";
+
+    setTimeout(function(){
+
+        document.getElementById("card4").classList.remove("active");
+        document.getElementById("card5").classList.add("active");
+
+    },800);
+
+}
+// ===========================
+// QUESTION 5 - WHO IS MORE IRRITATING?
+// ===========================
+
+let irritatingWrong = 0;
+
+function wrongIrritating(){
+
+    irritatingWrong++;
+
+    if(irritatingWrong >= 5){
+
+        document.getElementById("m5").innerHTML =
+        "💡 Hint: It's the one who made this game 😂";
+
+    }else{
+
+        document.getElementById("m5").innerHTML =
+        "😂 Nope! Try again.";
+
+    }
+
+}
+
+function correctIrritating(){
+
+    document.getElementById("m5").innerHTML =
+    "🤣 Correct! I admit it ❤️";
+
+    setTimeout(function(){
+
+        document.getElementById("card5").classList.remove("active");
+        document.getElementById("card6").classList.add("active");
+
+    },800);
+
+}
+</script>
